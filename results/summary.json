@@ -1,0 +1,116 @@
+{
+  "model": "mlx-community/Qwen3.5-4B-MLX-4bit",
+  "adapter": null,
+  "n_images": 900,
+  "accuracy": 0.4411,
+  "unparseable_answers": 160,
+  "per_country_accuracy": {
+    "AR": 0.0,
+    "TR": 0.0,
+    "HU": 0.0,
+    "AT": 0.167,
+    "PL": 0.167,
+    "DK": 0.167,
+    "GB": 0.2,
+    "MX": 0.233,
+    "PK": 0.267,
+    "ZA": 0.3,
+    "SE": 0.333,
+    "RO": 0.333,
+    "FR": 0.367,
+    "RU": 0.4,
+    "BR": 0.4,
+    "ES": 0.433,
+    "CA": 0.433,
+    "DE": 0.5,
+    "PT": 0.5,
+    "GR": 0.567,
+    "TH": 0.567,
+    "IT": 0.567,
+    "IN": 0.7,
+    "FI": 0.733,
+    "NL": 0.733,
+    "NZ": 0.733,
+    "IE": 0.833,
+    "JP": 0.867,
+    "US": 0.867,
+    "AU": 0.867
+  },
+  "top_confusions": [
+    {
+      "true": "CA",
+      "predicted": "US",
+      "count": 15
+    },
+    {
+      "true": "GB",
+      "predicted": "IE",
+      "count": 14
+    },
+    {
+      "true": "PK",
+      "predicted": "IN",
+      "count": 12
+    },
+    {
+      "true": "PL",
+      "predicted": "OTHER",
+      "count": 12
+    },
+    {
+      "true": "TR",
+      "predicted": "OTHER",
+      "count": 11
+    },
+    {
+      "true": "SE",
+      "predicted": "FI",
+      "count": 11
+    },
+    {
+      "true": "MX",
+      "predicted": "OTHER",
+      "count": 10
+    },
+    {
+      "true": "AT",
+      "predicted": "OTHER",
+      "count": 10
+    },
+    {
+      "true": "AR",
+      "predicted": "OTHER",
+      "count": 10
+    },
+    {
+      "true": "PK",
+      "predicted": "OTHER",
+      "count": 10
+    },
+    {
+      "true": "RO",
+      "predicted": "RU",
+      "count": 9
+    },
+    {
+      "true": "ZA",
+      "predicted": "US",
+      "count": 9
+    },
+    {
+      "true": "BR",
+      "predicted": "OTHER",
+      "count": 8
+    },
+    {
+      "true": "AT",
+      "predicted": "DE",
+      "count": 8
+    },
+    {
+      "true": "DE",
+      "predicted": "OTHER",
+      "count": 7
+    }
+  ]
+}
