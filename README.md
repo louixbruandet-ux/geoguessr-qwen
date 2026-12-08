@@ -119,15 +119,15 @@ street photo ──► Qwen3.5-4B (4-bit, frozen) + LoRA adapter (trained) ─�
 git clone https://github.com/<you>/geoguessr-qwen.git
 cd geoguessr-qwen
 python3 -m venv .venv && source .venv/bin/activate
-pip install -U "mlx-vlm[train]" huggingface_hub pandas pycountry pillow
+pip install -install -r requirements.txt
 ```
 
 ### 2. Download and prepare the data
 
 ```bash
-python prepare_data.py download --train-zips 2 --test-zips 1 --delete-zips
-python prepare_data.py build --countries 30 --train-per-country 150 --test-per-country 30
-python prepare_training.py --max-side 512 --out-dir data/lora512
+python scripts/prepare_data.py download --train-zips 2 --test-zips 1 --delete-zips
+python scripts/prepare_data.py build --countries 30 --train-per-country 150 --test-per-country 30
+python scripts/prepare_training.py --max-side 512 --out-dir data/lora512
 ```
 
 OSV-5M zips are several GB each, so check your free disk space first.
@@ -135,7 +135,7 @@ OSV-5M zips are several GB each, so check your free disk space first.
 ### 3. Measure the baseline
 
 ```bash
-python evaluate.py --model mlx-community/Qwen3.5-4B-MLX-4bit \
+python scripts/evaluate.py --model mlx-community/Qwen3.5-4B-MLX-4bit \
   --test data/test.jsonl --max-side 512 --out results/baseline_512
 ```
 
@@ -165,7 +165,7 @@ caffeinate -i python -m mlx_vlm.train \
 ### 5. Evaluate the fine-tuned model
 
 ```bash
-python evaluate.py --model mlx-community/Qwen3.5-4B-MLX-4bit --adapter adapters/geo \
+python scripts/evaluate.py --model mlx-community/Qwen3.5-4B-MLX-4bit --adapter adapters/geo \
   --test data/test.jsonl --max-side 512 --out results/finetuned_512
 ```
 
