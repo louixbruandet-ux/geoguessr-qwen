@@ -1,0 +1,5 @@
+mlx-vlm[train]
+pandas
+pycountry
+pillow
+huggingface_hub
