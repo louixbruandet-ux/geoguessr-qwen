@@ -4,6 +4,8 @@ Can a 4-billion-parameter vision-language model, fine-tuned on a laptop, learn t
 
 This project measures how much **Qwen3.5-4B** (4-bit MLX build) can improve at recognising a country from a street-level photo. It first measures how well the model guesses countries out of the box, then fine-tunes it with LoRA on street-level photos from 30 countries. Everything runs locally on Apple Silicon with [MLX](https://github.com/ml-explore/mlx) and [mlx-vlm](https://github.com/Blaizzy/mlx-vlm).
 
+**Adapter weights:** [huggingface.co/LouisBruandet/geoguessr-qwen-lora](https://huggingface.co/LouisBruandet/geoguessr-qwen-lora)
+
 ## Why this project
 
 I love GeoGuessr, and my favourite mode is also the hardest: **NMPZ** (No Move, No Pan, No Zoom). You get a single frozen image and have to place it on the map from whatever clues it contains: road markings, bollards, vegetation, architecture, the script on a sign. That is exactly what a vision model has to do, so I wanted to see how far a small model running on my own laptop could get at the same exercise.
@@ -13,6 +15,8 @@ I see this repository as the **first step of a broader project**. The next stage
 | Photo | True country | Base answer | Fine tuned answer |
 |---|---|---|---|
 | <img  height="256" alt="172144612023997" src="https://github.com/user-attachments/assets/c1a849f4-ea7d-4acb-85ee-0c69c95d35f0" />| United States | Canada (wrong) | United States (correct)|
+
+*Photo from the OpenStreetView-5M test set, CC BY-SA.*
 
 
 ## Results at a glance
@@ -24,7 +28,7 @@ Test set: **900 images, 30 countries, 30 images each**, never seen during traini
 | Base Qwen3.5-4B | 44.1% | 160 / 900 | 53.6% |
 | **Fine-tuned (LoRA `geo_full_part2`)** | **47.9%** | **0 / 900** | 47.9% |
 
-Random guessing would score 3.3% (1 in 30).
+Random guessing would score 3.3% (1 in 30). Full results are in [`results/summary_base.json`](results/summary_base.json) and [`results/summary_finetuned.json`](results/summary_finetuned.json).
 
 **What this shows, honestly:**
 
@@ -102,8 +106,8 @@ street photo ──► Qwen3.5-4B (4-bit, frozen) + LoRA adapter (trained) ─�
 
 | Setting | Value |
 |---|---|
-| Hardware | MacBook `<model>`, `<RAM>` GB unified memory |
-| Framework | mlx-vlm `<version>` |
+| Hardware | MacBook `MacBook Air M2`, `8` GB unified memory |
+| Framework | mlx-vlm `0.8.2` |
 | Steps | ~3,500 at batch size 1 (1,500 + 2,000 after a resume), about 0.86 passes over the training set |
 | Learning rate | 1e-4, constant (AdamW) |
 | LoRA rank / alpha / dropout | 16 / 32 / 0.05 |
@@ -116,10 +120,10 @@ street photo ──► Qwen3.5-4B (4-bit, frozen) + LoRA adapter (trained) ─�
 ### 1. Install
 
 ```bash
-git clone https://github.com/<you>/geoguessr-qwen.git
+git clone https://github.com/louixbruandet-ux/geoguessr-qwen.git
 cd geoguessr-qwen
 python3 -m venv .venv && source .venv/bin/activate
-pip install -install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ### 2. Download and prepare the data
