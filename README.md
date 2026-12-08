@@ -16,7 +16,6 @@ I see this repository as the **first step of a broader project**. The next stage
 |---|---|---|---|
 | <img  height="256" alt="172144612023997" src="https://github.com/user-attachments/assets/c1a849f4-ea7d-4acb-85ee-0c69c95d35f0" />| United States | Canada (wrong) | United States (correct)|
 
-*Photo from the OpenStreetView-5M test set, CC BY-SA.*
 
 
 ## Results at a glance
