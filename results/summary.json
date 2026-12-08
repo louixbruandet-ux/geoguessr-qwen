@@ -1,91 +1,81 @@
 {
   "model": "mlx-community/Qwen3.5-4B-MLX-4bit",
-  "adapter": null,
+  "adapter": "adapters/geo_full_part2",
   "n_images": 900,
-  "accuracy": 0.4411,
-  "unparseable_answers": 160,
+  "accuracy": 0.4789,
+  "unparseable_answers": 0,
   "per_country_accuracy": {
-    "AR": 0.0,
-    "TR": 0.0,
-    "HU": 0.0,
-    "AT": 0.167,
-    "PL": 0.167,
-    "DK": 0.167,
-    "GB": 0.2,
-    "MX": 0.233,
-    "PK": 0.267,
-    "ZA": 0.3,
-    "SE": 0.333,
-    "RO": 0.333,
-    "FR": 0.367,
-    "RU": 0.4,
-    "BR": 0.4,
-    "ES": 0.433,
-    "CA": 0.433,
-    "DE": 0.5,
-    "PT": 0.5,
-    "GR": 0.567,
-    "TH": 0.567,
-    "IT": 0.567,
-    "IN": 0.7,
-    "FI": 0.733,
-    "NL": 0.733,
-    "NZ": 0.733,
-    "IE": 0.833,
-    "JP": 0.867,
-    "US": 0.867,
-    "AU": 0.867
+    "DE": 0.067,
+    "PL": 0.067,
+    "GB": 0.133,
+    "SE": 0.2,
+    "DK": 0.233,
+    "PT": 0.267,
+    "BR": 0.267,
+    "IT": 0.267,
+    "RO": 0.267,
+    "AT": 0.333,
+    "US": 0.333,
+    "HU": 0.333,
+    "AR": 0.4,
+    "PK": 0.4,
+    "TR": 0.433,
+    "IE": 0.433,
+    "GR": 0.467,
+    "FR": 0.5,
+    "RU": 0.6,
+    "ZA": 0.633,
+    "AU": 0.667,
+    "NZ": 0.7,
+    "MX": 0.733,
+    "ES": 0.733,
+    "TH": 0.767,
+    "NL": 0.8,
+    "JP": 0.8,
+    "CA": 0.8,
+    "FI": 0.833,
+    "IN": 0.9
   },
   "top_confusions": [
     {
-      "true": "CA",
-      "predicted": "US",
-      "count": 15
-    },
-    {
-      "true": "GB",
-      "predicted": "IE",
-      "count": 14
+      "true": "SE",
+      "predicted": "FI",
+      "count": 19
     },
     {
       "true": "PK",
       "predicted": "IN",
-      "count": 12
+      "count": 16
+    },
+    {
+      "true": "US",
+      "predicted": "CA",
+      "count": 16
+    },
+    {
+      "true": "IT",
+      "predicted": "ES",
+      "count": 15
+    },
+    {
+      "true": "PT",
+      "predicted": "ES",
+      "count": 13
+    },
+    {
+      "true": "DK",
+      "predicted": "NL",
+      "count": 10
+    },
+    {
+      "true": "BR",
+      "predicted": "MX",
+      "count": 9
     },
     {
       "true": "PL",
-      "predicted": "OTHER",
-      "count": 12
-    },
-    {
-      "true": "TR",
-      "predicted": "OTHER",
-      "count": 11
-    },
-    {
-      "true": "SE",
-      "predicted": "FI",
-      "count": 11
-    },
-    {
-      "true": "MX",
-      "predicted": "OTHER",
-      "count": 10
-    },
-    {
-      "true": "AT",
-      "predicted": "OTHER",
-      "count": 10
-    },
-    {
-      "true": "AR",
-      "predicted": "OTHER",
-      "count": 10
-    },
-    {
-      "true": "PK",
-      "predicted": "OTHER",
-      "count": 10
+      "predicted": "HU",
+      "count": 9
     },
     {
       "true": "RO",
@@ -93,24 +83,34 @@
       "count": 9
     },
     {
-      "true": "ZA",
-      "predicted": "US",
+      "true": "DE",
+      "predicted": "NL",
       "count": 9
     },
     {
-      "true": "BR",
-      "predicted": "OTHER",
+      "true": "GR",
+      "predicted": "ES",
       "count": 8
     },
     {
-      "true": "AT",
-      "predicted": "DE",
+      "true": "DK",
+      "predicted": "FR",
       "count": 8
     },
     {
-      "true": "DE",
-      "predicted": "OTHER",
+      "true": "GB",
+      "predicted": "IE",
       "count": 7
+    },
+    {
+      "true": "AU",
+      "predicted": "ZA",
+      "count": 7
+    },
+    {
+      "true": "GB",
+      "predicted": "FR",
+      "count": 6
     }
   ]
 }
